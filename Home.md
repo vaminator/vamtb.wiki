@@ -4,7 +4,7 @@ VamTB is a console script to help in several tasks around the amazing [Virt-a-Ma
 
 ---
 ---
-## Installation
+# Installation
 ---
 ### Pre-requisites
 
@@ -113,7 +113,7 @@ This will update the database for vars starting with Community (use %) :
 vtb -pf Community.% dbscan
 ```
 
-## Use cases
+# Use cases
 
 ---
 
@@ -156,6 +156,7 @@ Get short stats on your vars per creator:
 vtb statsvar
 ```
 
+---
 
 ### Dependency
 
@@ -212,6 +213,7 @@ Check how many files from that var has duplicates in other vars:
 ```
 vtb -f Community.Creation.1 dupinfo
 ```
+---
 
 ### Database and deduplication
 This is advance use. You will need to have the vars you consider reference as declared as REFERENCE.
@@ -223,8 +225,10 @@ vtb -f Community.Creation.1 reref
 ```
 It will guide you through the process and ask you for every proposed modification. If the var is modified, vamtb will create a backup of the original, named *var.orig* in the same directory. 
 
+---
+---
 
-Wiki to be continued... other features to be documented:
+Wiki to be continued... other features not yet documented:
 * Packing of vars for several source
 * Mass creation of vars from a subtree of resources
 * Thumbnail generation from vars
