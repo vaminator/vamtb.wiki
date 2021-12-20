@@ -181,7 +181,7 @@ If you created a database with dbscan, you can add the -b option to use the data
 vtb -vbf Community.Creation.1 checkdeps
 ```
 
-*Plot dependencies:**
+*Plot dependencies:*
 
 You can get a dependency graph of a var with information on size, license and wether or not you have the dependency:
 
@@ -221,10 +221,12 @@ Some creators are already declared as such.
 ```
 vtb -f Community.Creation.1 reref
 ```
-It will guide you through the process.
+It will guide you through the process and ask you for every proposed modification. If the var is modified, vamtb will create a backup of the original, named *var.orig* in the same directory. 
 
 
 Wiki to be continued... other features to be documented:
 * Packing of vars for several source
 * Mass creation of vars from a subtree of resources
 * Thumbnail generation from vars
+* Getting girls in your bed
+* Uploading vars
