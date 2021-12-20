@@ -18,7 +18,6 @@ You will also need *windows terminal*. Install it.
 Download the latest one from *Stable Releases* [here](https://www.python.org/downloads/windows/)
 
 The simplest is to use the *Windows installer (64-bit)*.
-Download 
 
 *VamTB*:
 
