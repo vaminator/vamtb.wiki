@@ -228,5 +228,5 @@ Wiki to be continued... other features to be documented:
 * Packing of vars for several source
 * Mass creation of vars from a subtree of resources
 * Thumbnail generation from vars
-* Getting girls in your bed
+* Getting real girls in your bed
 * Uploading vars
