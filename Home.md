@@ -150,6 +150,8 @@ vtb -v sortvar
 ```
 Note that if a file with same name exists in the subdirectory and files are different, it will refuse to overwrite it. Its up to you to remove the unwanted file.
 
+*Get stats*
+
 Get short stats on your vars per creator:
 ```
 vtb statsvar
@@ -212,6 +214,27 @@ Check how many files from that var has duplicates in other vars:
 ```
 vtb -f Community.Creation.1 dupinfo
 ```
+---
+
+### Uploading
+
+You can upload to Internet Archive and Anonfiles (requires a login)
+
+Internet archive:
+```
+vtb -f Community.Creation.1 ia
+```
+
+Anonfiles:
+```
+vtb -f Community.Creation.1 anon
+```
+
+Multiple upload will upload to all of them:
+```
+vtb -f Community.Creation.1 multiup
+```
+
 ---
 
 ### Database and deduplication
