@@ -268,7 +268,6 @@ A typical workflow would be:
 ---
 
 Wiki to be continued... other features not yet documented:
-* Packing of vars for several source
-* Getting real girls in your bed
-* Mass creation of vars from a subtree of resources
-* Thumbnail generation from vars
+* Packing of vars for several source (currently on branch temp, not yet merged)
+* Mass creation of vars from a subtree of resources (currently on branch temp, not yet merged)
+* Thumbnail generation from vars (currently on branch temp, not yet merged)
