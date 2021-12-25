@@ -1,4 +1,4 @@
-# Vam Tool Box
+Vam Tool Box
 
 VamTB is a console script to help in several tasks around the amazing [Virt-a-Mate](https://virtamate.com) software.
 
@@ -6,12 +6,12 @@ VamTB is a console script to help in several tasks around the amazing [Virt-a-Ma
 ---
 # Installation
 ---
-### Pre-requisites
+## Pre-requisites
 
 You will also need *windows terminal*. Install it.
 
 ---
-### From source code
+## From source code
 
 *Python*:
 
@@ -39,7 +39,7 @@ vtb
 
 ---
 
-### Binaries
+## Binaries
 
 No binary release is planned currently.
 
@@ -47,7 +47,7 @@ Later you might find recent binaries in [releases](https://github.com/vaminator/
 
 
 ---
-### Keep up-to-date with latest releases or development
+## Keep up-to-date with latest releases or development
 
 If you want to keep up to date, you can download [git](https://git-scm.com/download/win) and choose *64-bit Git for Windows Setup*.
 
@@ -116,7 +116,7 @@ vtb -pf Community.% dbscan
 
 ---
 
-### VAR collection handling
+## VAR collection handling
 
 *Check:*
 
@@ -159,7 +159,7 @@ vtb statsvar
 
 ---
 
-### Dependency
+## Dependency
 
 *Print dependencies:*
 Print dependency of your vars
@@ -194,7 +194,7 @@ It's pretty cool.
 
 ---
 
-### Information on vars
+## Information on vars
 
 Dump meta.json file:
 ```
@@ -216,7 +216,7 @@ vtb -f Community.Creation.1 dupinfo
 ```
 ---
 
-### Uploading
+## Uploading
 
 You can upload to Internet Archive and Anonfiles (requires a login)
 
@@ -237,7 +237,7 @@ vtb -f Community.Creation.1 multiup
 
 ---
 
-### Database and deduplication
+## Database and deduplication
 This is advance use. You will need to have the vars you consider reference as declared as REFERENCE.
 
 Some creators are already declared as such.
@@ -250,9 +250,24 @@ It will guide you through the process and ask you for every proposed modificatio
 ---
 ---
 
+# Workflow
+
+A typical workflow would be:
+
+  * Dwnload var
+  * Check it with _check_vars_
+  * List dependencies with _printrealdep_ vs _printdep_
+  * Add it to the database with _dbscan_
+  * Dedup with _reref_
+  * Sort it with _sortvar_
+
+  * Erase it from database with _dbdel_. Manually remove the var.
+
+---
+---
+
 Wiki to be continued... other features not yet documented:
 * Packing of vars for several source
+* Getting real girls in your bed
 * Mass creation of vars from a subtree of resources
 * Thumbnail generation from vars
-* Getting real girls in your bed
-* Uploading vars
