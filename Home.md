@@ -260,6 +260,7 @@ A typical workflow would be:
   * Add it to the database with _dbscan_
   * Dedup with _reref_
   * Sort it with _sortvar_
+  * If you want it to be a reference var (var which is used to dedup), set columns as ISREF to true
 
   * Erase it from database with _dbdel_. Manually remove the var.
 
